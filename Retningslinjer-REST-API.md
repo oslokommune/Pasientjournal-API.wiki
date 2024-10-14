@@ -1,4 +1,4 @@
-Alle operasjoner følger retningslinjer for [HTTP REST](https://www.hl7.org/fhir/http.html) type API som beskrevet av HL7. Som et minimum skal det være mulig å søke etter og lese de ulike ressursene nevnt i denne listen. Det er ønskelig at et EPJ tilbyr flere muligheter for interaksjon med helsedata slik som mulighet til å skrive og oppdatere.  
+API følger retningslinjer for [HTTP REST](https://www.hl7.org/fhir/http.html) type API som beskrevet av HL7. Som et minimum skal det være mulig å søke etter og lese de ulike ressursene nevnt i denne listen. Det er ønskelig at et EPJ tilbyr flere muligheter for interaksjon med helsedata slik som mulighet til å skrive og oppdatere.  
 
  
 
