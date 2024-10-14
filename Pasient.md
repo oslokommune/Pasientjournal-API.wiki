@@ -1,3 +1,5 @@
+Pasient 
+
 Kategori av operasjoner relatert til pasienter. En pasient er et individ med en unik system-id og typisk en nasjonal identifikator som F-nr, D-nr eller kombinasjon av fornavn/etternavn og en fødselsdato. En pasient er unik i kontekst av et journalsystem. 
 
  
@@ -23,3 +25,203 @@ Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som
 Pasient.Oppdater - PUT/PATCH 
 
 Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id. 
+
+ 
+
+Personell 
+
+Kategori av operasjoner relatert til personell og administrasjon av personell. Denne gruppen med funksjonalitet inkluderer en egen operasjon for å hente ut aktiv kontekst for en innlogget bruker. I denne beskrivelsen er begrepene bruker og personell å betrakte som likestilte.  
+
+ 
+
+Personell.Søk - GET/POST 
+
+Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange brukere for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om bruker inklusive id. 	  	 
+
+ 
+
+Personell.Hent - GET 
+
+Returnerer personalia og annen data knyttet til bruker med id i samsvar med verdi fra forespørsel. 
+
+ 
+
+Personell.HentKontekst - GET 
+
+Returnerer kontekstinformasjon fra pasientjournal for en aktiv brukersesjon. Bruker angis i forespørsel. Kontekst inneholder informasjon om innlogget bruker, aktiv pasient, kontakt/behandlingssituasjon/begrunnelse for aktivering av journal, seksjon/avdeling. Kontekst skal inneholde tilstrekkelig data for å konstruere en [helsepersonellattest](https://github.com/NorskHelsenett/Tillitsrammeverk/blob/main/specs/informasjons_og_datamodell.md) i samsvar med regler fra Felles Tillitsmodell. 
+
+ 
+
+Personell.Opprett - POST  
+
+Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik id i journalsystemet. Hvis en bruker allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen bruker. 
+
+ 
+
+Personell.Oppdater - PUT/PATCH 
+
+Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id. 
+
+ 
+
+ 
+
+Hendelse 
+
+Kategori av operasjoner relatert til en hendelse. En hendelse har typisk en knytning til både helsepersonell og pasient. Pasient og personell har en tilknytning til en lokasjon og en hendelse har typisk en klassifikasjon som for eksempel “konsultasjon”. En hendelse er avgrenset i tid. I denne beskrivelsen er begrepene hendelse og kontakt å betrakte som likestilte.  
+
+ 
+
+Hendelse.Søk - GET/POST 
+
+Hent liste med hendelser som er i samsvar med søkekriterier, returnerer 0 til mange hendelser for kombinasjon av søkeparametere. Liste inneholder grunnleggende informasjon om hendelse slik som tidspunkt, type, lokasjon, pasient og id. 	  	 
+
+ 
+
+Hendelse.Hent - GET 
+
+Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra forespørsel. 
+
+ 
+
+Hendelse.Opprett - POST  
+
+Opprett en hendelse med verdier fra forespørsel. 
+
+ 
+
+Hendelse.Oppdater - PUT/PATCH 
+
+Oppdater en hendelse med verdier fra forespørsel, hendelsen identifiseres med id. 
+
+ 
+
+Avtale 
+
+Kategori av operasjoner relatert til en pasientavtale. En avtale har typisk en tilknytning både til en pasient og en lokasjon. En avtale er avgrenset i tid og har typisk en status for om den er aktiv, fremtidig eller avsluttet.  
+
+ 
+
+Avtale.Søk - GET/POST 
+
+Hent liste med avtaler som er i samsvar med søkekriterier, returnerer 0 til mange avtaler for kombinasjon av søkeparametere. Liste inneholder grunnleggende informasjon om avtale slik som tidspunkt, lokasjon, status og id. 
+
+ 
+
+Mulige søkekriterier:  
+
+* avdeling/team/enhet 
+
+* pasient 
+
+* ansatt 
+
+* type avtale 
+
+* ikke startet/aktiv/avsluttet 	  	 
+
+ 
+
+Avtale.Hent - GET 
+
+Returnerer data knyttet til en avtale med id som er i samsvar med verdi fra forespørsel. 
+
+ 
+
+Avtale.Opprett - POST  
+
+Opprett en avtale med verdier fra forespørsel. 
+
+ 
+
+Avtale.Oppdater - PUT/PATCH 
+
+Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id. 
+
+ 
+
+Notat 
+
+Kategori av operasjoner relatert til notater. Et notat har typisk en tilknytning både til en pasient, personell og kontakt. Et notat kan bestå av en kombinasjon av tekst og mer strukturerte elementer som en eller flere observasjoner 
+
+ 
+
+Notat.Søk - GET/POST 
+
+Hent liste med notater som er i samsvar med søkekriterier, returnerer 0 til mange notater for kombinasjon av søkeparametere. Liste inneholder grunnleggende informasjon slik som tittel, type, dato opprettet og id. 	  	 
+
+ 
+
+Notat.Hent - GET 
+
+Returnerer data knyttet til et notat med id som er i samsvar med verdi fra forespørsel. 
+
+ 
+
+Notat.Opprett - POST  
+
+Opprett et notat med verdier fra forespørsel. 
+
+ 
+
+Notat.Oppdater - PUT/PATCH 
+
+Oppdater et notat med verdier fra forespørsel, notatet identifiseres med id. 
+
+ 
+
+Dokument 
+
+Kategori av operasjoner relatert til et dokument. Et dokument har typisk en tilknytning både til en pasient, personell og en lokasjon. Et dokument er typisk av en bestemt type, for eksempel “Epikrise” og i et bestemt format, for eksempel “XML”. Et dokument kan ha en status som indikerer om det kan deles med pasient eller helsepersonell. 
+
+ 
+
+Dokument.Søk - GET/POST 
+
+Hent liste med dokumenter som er i samsvar med søkekriterier, returnerer 0 til mange dokumenter for kombinasjon av søkeparametere. Liste inneholder grunnleggende informasjon om dokumentene slik som tittel, format, dato opprettet og id. 	  	 
+
+ 
+
+Dokument.Hent - GET 
+
+Returnerer data knyttet til et dokument med id som er i samsvar med verdi fra forespørsel. 
+
+ 
+
+Dokument.Opprett - POST  
+
+Opprett et dokument med verdier fra forespørsel. 
+
+ 
+
+Dokument.Oppdater - PUT/PATCH 
+
+Oppdater et dokument med verdier fra forespørsel, dokumentet identifiseres med id. 
+
+ 
+
+Tjeneste 
+
+Kategori av operasjoner relatert til tjenester en pasient kan motta. En tjeneste har typisk en tilknytning både til en pasient og en lokasjon. En tjeneste er typisk av en bestemt type, for eksempel “Helsetjenester i hjemmet” og har en gitt varighet. I denne beskrivelsen er begrepene tjeneste og tiltak å betrakte som likestilte. 
+
+ 
+
+Tjeneste.Søk - GET/POST 
+
+Hent liste med tjenester som er i samsvar med søkekriterier, returnerer 0 til mange tjenester for kombinasjon av søkeparametere. Liste inneholder grunnleggende informasjon om tjeneste slik som type, pasient, dato opprettet, status og id. 	  	 
+
+Tjeneste.Hent - GET 
+
+Returnerer data knyttet til en tjeneste med id som er i samsvar med verdi fra forespørsel. 
+
+ 
+
+Tjeneste.Opprett - POST  
+
+Opprett en tjeneste med verdier fra forespørsel. Tjeneste kan potensiellt knyttes til en pasient. 
+
+ 
+
+Tjeneste.Oppdater - PUT/PATCH 
+
+Oppdater en tjeneste med verdier fra forespørsel, instans av tjeneste identifiseres med id.
