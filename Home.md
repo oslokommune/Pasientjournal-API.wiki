@@ -1,1 +1,3 @@
-Welcome to the Pasientjournal-API wiki!
+Eierskap og råderett over helsedata registrert i helsevirksomheter er et tydelig krav fra norske kommuner. Evne til å samhandle med andre helsetjenester på tvers av regioner og sektor er et fundamentalt behov som i dag ikke er godt nok dekket. Bedre interoperabilitet via standardiserte grensesnitt gir kommunene økt fleksibilitet og vil bidra til robuste og tilpasningsdyktige helsetjenester. Tilgang til data kan ikke kun begrenses til grafisk brukergrensesnitt eller fil, det er nødvendig med mulighet for sikrere og dypere integrasjon. Ett tiltak kan være et krav om at alle elektroniske pasientjournaler leveres med et basis-API bygget på nasjonale standarder og moderne teknologi. Dette er ment å være et utkast til et slikt API.
+
+Følgende er ment som et startpunkt og er på ingen måte en komplett beskrivelse. Det er sterkt ønskelig med innspill, kritikk og forslag til endringer.

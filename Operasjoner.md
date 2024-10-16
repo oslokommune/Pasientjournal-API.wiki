@@ -1,4 +1,4 @@
-## Pasient
+## Pasient 
 
 Kategori av operasjoner relatert til pasienter. En pasient er et individ med en unik system-id og typisk en nasjonal
 identifikator som F-nr, D-nr eller kombinasjon av fornavn/etternavn og en fødselsdato. En pasient er unik i kontekst av
