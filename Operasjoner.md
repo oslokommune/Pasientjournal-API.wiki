@@ -6,7 +6,7 @@ et journalsystem.
 
 <details>
  <summary> <code><b>Search</b></code></summary>
- Hent liste med pasienter i samsvar med søkekriterier, returnerer 0 til mange pasienter for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om pasient inklusive id.<br/>
+ Hent liste med pasienter i samsvar med søkekriterier, returnerer 0 til mange pasienter for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om pasient inklusive id.<br/><br/>
 <details>
  <summary><code>GET</code></summary>
 
@@ -45,11 +45,11 @@ et journalsystem.
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Read</b></code></summary>
-Returnerer personalia og annen data knyttet til pasient med id i samsvar med verdi fra forespørsel. <br/>
+Returnerer personalia og annen data knyttet til pasient med id i samsvar med verdi fra forespørsel. <br/><br/>
 <details>
  <summary><code>GET</code> </summary>
 
@@ -69,11 +69,11 @@ Returnerer personalia og annen data knyttet til pasient med id i samsvar med ver
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Create</b></code></summary>
-Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som er unik for journalsystemet. Hvis en pasient allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen ny pasient.  <br/>
+Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som er unik for journalsystemet. Hvis en pasient allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen ny pasient.  <br/><br/>
 <details>
  <summary><code>POST</code></summary>
 
@@ -93,11 +93,11 @@ Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Update</b></code></summary>
-Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  <br/>
+Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  <br/><br/>
 <details>
  <summary><code>PUT</code></summary>
 
@@ -138,7 +138,7 @@ Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  
 </details>
 </details>
 
-<hr style="border-top: 2px solid">
+------------------------------------------------------------------------------
 
 ## Personell
 
@@ -148,7 +148,7 @@ bruker og personell å betrakte som likestilte.
 
 <details>
  <summary> <code><b>Search</b></code></summary>
-Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange brukere for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om bruker inklusive id.  <br/>
+Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange brukere for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om bruker inklusive id.  <br/><br/>
 <details>
  <summary><code>GET</code></summary>
 
@@ -187,11 +187,11 @@ Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange br
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Read</b></code></summary>
-Returnerer personalia og annen data knyttet til bruker med id i samsvar med verdi fra forespørsel.  <br/>
+Returnerer personalia og annen data knyttet til bruker med id i samsvar med verdi fra forespørsel.  <br/><br/>
 <details>
  <summary><code>GET</code> </summary>
 
@@ -234,11 +234,11 @@ Felles Tillitsmodell.
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Create</b></code></summary>
-Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik id i journalsystemet. Hvis en bruker allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen bruker.  <br/>
+Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik id i journalsystemet. Hvis en bruker allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen bruker.  <br/><br/>
 <details>
  <summary><code>POST</code></summary>
 
@@ -258,11 +258,11 @@ Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Update</b></code></summary>
-Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <br/>
+Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <br/><br/>
 <details>
  <summary><code>PUT</code></summary>
 
@@ -303,7 +303,7 @@ Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <b
 </details>
 </details>
 
-<hr style="border-top: 2px solid">
+------------------------------------------------------------------------------
 
 ## Hendelse
 
@@ -317,7 +317,7 @@ likestilte.
 Hent liste med hendelser som er i samsvar med søkekriterier, returnerer 0 til mange hendelser for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon om hendelse slik som tidspunkt, type, lokasjon, pasient og
 id.
-<br/>
+<br/><br/>
 <details>
  <summary><code>GET</code></summary>
 
@@ -356,11 +356,11 @@ id.
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Read</b></code></summary>
-Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra forespørsel. <br/>
+Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra forespørsel. <br/><br/>
 <details>
  <summary><code>GET</code> </summary>
 
@@ -380,12 +380,12 @@ Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra fo
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Create</b></code></summary>
 Opprett en hendelse med verdier fra forespørsel.
- <br/>
+ <br/><br/>
 <details>
  <summary><code>POST</code></summary>
 
@@ -405,12 +405,12 @@ Opprett en hendelse med verdier fra forespørsel.
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Update</b></code></summary>
 Oppdater en hendelse med verdier fra forespørsel, hendelsen identifiseres med id.
-<br/>
+<br/><br/>
 <details>
  <summary><code>PUT</code></summary>
 
@@ -451,7 +451,7 @@ Oppdater en hendelse med verdier fra forespørsel, hendelsen identifiseres med i
 </details>
 </details>
 
-<hr style="border-top: 2px solid">
+------------------------------------------------------------------------------
 
 ## Avtale
 Kategori av operasjoner relatert til en pasientavtale. En avtale har typisk en tilknytning både til en pasient og en
@@ -462,7 +462,7 @@ lokasjon. En avtale er avgrenset i tid og har typisk en status for om den er akt
 Hent liste med avtaler som er i samsvar med søkekriterier, returnerer 0 til mange avtaler for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon om avtale slik som tidspunkt, lokasjon, status og id.
 
-<br/>
+<br/><br/>
 <details>
  <summary><code>GET</code></summary>
 
@@ -509,12 +509,12 @@ søkeparametere. Liste inneholder grunnleggende informasjon om avtale slik som t
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Read</b></code></summary>
 Returnerer data knyttet til en avtale med id som er i samsvar med verdi fra forespørsel.
-<br/>
+<br/><br/>
 <details>
  <summary><code>GET</code> </summary>
 
@@ -534,12 +534,12 @@ Returnerer data knyttet til en avtale med id som er i samsvar med verdi fra fore
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Create</b></code></summary>
 Opprett en avtale med verdier fra forespørsel.
- <br/>
+ <br/><br/>
 <details>
  <summary><code>POST</code></summary>
 
@@ -559,12 +559,12 @@ Opprett en avtale med verdier fra forespørsel.
 
 
 </details>
-<hr style="border-top: 1px dotted gray;">
+<hr style="border: 2px solid gray;">
 </details>
 <details>
 <summary> <code><b>Update</b></code></summary>
 Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id.
-<br/>
+<br/><br/>
 <details>
  <summary><code>PUT</code></summary>
 
@@ -605,7 +605,7 @@ Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id.
 </details>
 </details>
 
-<hr style="border-top: 2px solid">
+------------------------------------------------------------------------------
 
 ## Notat
 
