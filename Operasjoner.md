@@ -612,22 +612,150 @@ Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id.
 Kategori av operasjoner relatert til notater. Et notat har typisk en tilknytning både til en pasient, personell og
 kontakt. Et notat kan bestå av en kombinasjon av tekst og mer strukturerte elementer som en eller flere observasjoner
 
-### Notat.Søk - GET/POST
-
+<details>
+ <summary> <code><b>Search</b></code></summary>
 Hent liste med notater som er i samsvar med søkekriterier, returnerer 0 til mange notater for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon slik som tittel, type, dato opprettet og id.
+<br/><br/>
+<details>
+ <summary><code>GET</code></summary>
 
-### Notat.Hent - GET
+##### Parameters
 
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+> | department_id | optional | uuid      |             |
+> | user_id       | optional | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<details>
+ <summary><code>POST</code></summary>
+
+##### Parameters
+
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+> | department_id | optional | uuid      |             |
+> | user_id       | optional | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Read</b></code></summary>
 Returnerer data knyttet til et notat med id som er i samsvar med verdi fra forespørsel.
+<br/><br/>
+<details>
+ <summary><code>GET</code> </summary>
 
-### Notat.Opprett - POST
+##### Parameters
 
+> | name  |  type     | data type    | description |
+> |-------|-----------|--------------|-------------|
+> | note_id | required  | uuid         |             |
+
+##### Responses
+
+> | http code | content-type                  | response                                                                                                                                        |
+> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `}`  |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Create</b></code></summary>
 Opprett et notat med verdier fra forespørsel.
+ <br/><br/>
+<details>
+ <summary><code>POST</code></summary>
 
-### Notat.Oppdater - PUT/PATCH
+##### Parameters
 
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                  |
+> |-----------|-----------------------------------|-------------------------------------------|
+> | `201`     | `text/plain;charset=UTF-8`        | ``                                        |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Update</b></code></summary>
 Oppdater et notat med verdier fra forespørsel, notatet identifiseres med id.
+<br/><br/>
+<details>
+ <summary><code>PUT</code></summary>
+
+##### Parameters
+
+> | name    | type       | data type | description |
+> |---------|------------|-----------|-------------|
+> | note_id | required   | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                                                                                                               |
+> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        | `{` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `}`   |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+
+
+</details>
+<details>
+ <summary><code>PATCH</code></summary>
+
+##### Parameters
+
+> | name         |  type     | data type   | description |
+> |--------------|-----------|-------------|-------------|
+> | note_id  | required  | uuid        |             |
+
+##### Responses
+
+> | http code | content-type       | response                                  |
+> |-----------|--------------------|-------------------------------------------|
+> | `204`     | ``                 | `NO CONTENT`                              |
+> | `400`     | `application/json` | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json` | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+</details>
+
+------------------------------------------------------------------------------
 
 ## Dokument
 
@@ -635,22 +763,150 @@ Kategori av operasjoner relatert til et dokument. Et dokument har typisk en tilk
 og en lokasjon. Et dokument er typisk av en bestemt type, for eksempel “Epikrise” og i et bestemt format, for eksempel
 “XML”. Et dokument kan ha en status som indikerer om det kan deles med pasient eller helsepersonell.
 
-### Dokument.Søk - GET/POST
-
+<details>
+ <summary> <code><b>Search</b></code></summary>
 Hent liste med dokumenter som er i samsvar med søkekriterier, returnerer 0 til mange dokumenter for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon om dokumentene slik som tittel, format, dato opprettet og id.
+<br/><br/>
+<details>
+ <summary><code>GET</code></summary>
 
-### Dokument.Hent - GET
+##### Parameters
 
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+> | department_id | optional | uuid      |             |
+> | user_id       | optional | uuid      |             |
+> | type          | optional | string    |             |
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<details>
+ <summary><code>POST</code></summary>
+
+##### Parameters
+
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+> | department_id | optional | uuid      |             |
+> | user_id       | optional | uuid      |             |
+> | type          | optional | string    |             |
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Read</b></code></summary>
 Returnerer data knyttet til et dokument med id som er i samsvar med verdi fra forespørsel.
+<br/><br/>
+<details>
+ <summary><code>GET</code> </summary>
 
-### Dokument.Opprett - POST
+##### Parameters
 
+> | name        |  type     | data type    | description |
+> |-------------|-----------|--------------|-------------|
+> | document_id | required  | uuid         |             |
+
+##### Responses
+
+> | http code | content-type                  | response                                                                                                                                        |
+> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference) `}`  |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Create</b></code></summary>
 Opprett et dokument med verdier fra forespørsel.
+ <br/><br/>
+<details>
+ <summary><code>POST</code></summary>
 
-### Dokument.Oppdater - PUT/PATCH
+##### Parameters
 
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                  |
+> |-----------|-----------------------------------|-------------------------------------------|
+> | `201`     | `text/plain;charset=UTF-8`        | ``                                        |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Update</b></code></summary>
 Oppdater et dokument med verdier fra forespørsel, dokumentet identifiseres med id.
+<br/><br/>
+<details>
+ <summary><code>PUT</code></summary>
+
+##### Parameters
+
+> | name         | type       | data type | description |
+> |--------------|------------|-----------|-------------|
+> | document_id  | required   | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                                                                                                               |
+> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        | `{` [DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference) `}`   |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+
+
+</details>
+<details>
+ <summary><code>PATCH</code></summary>
+
+##### Parameters
+
+> | name         |  type     | data type   | description |
+> |--------------|-----------|-------------|-------------|
+> | document_id  | required  | uuid        |             |
+
+##### Responses
+
+> | http code | content-type       | response                                  |
+> |-----------|--------------------|-------------------------------------------|
+> | `204`     | ``                 | `NO CONTENT`                              |
+> | `400`     | `application/json` | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json` | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+</details>
 
 ## Tjeneste
 
@@ -658,20 +914,142 @@ Kategori av operasjoner relatert til tjenester en pasient kan motta. En tjeneste
 pasient og en lokasjon. En tjeneste er typisk av en bestemt type, for eksempel “Helsetjenester i hjemmet” og har en gitt
 varighet. I denne beskrivelsen er begrepene tjeneste og tiltak å betrakte som likestilte.
 
-### Tjeneste.Søk - GET/POST
-
+<details>
+ <summary> <code><b>Search</b></code></summary>
 Hent liste med tjenester som er i samsvar med søkekriterier, returnerer 0 til mange tjenester for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon om tjeneste slik som type, pasient, dato opprettet, status og
 id.
+<br/><br/>
+<details>
+ <summary><code>GET</code></summary>
 
-### Tjeneste.Hent - GET
+##### Parameters
 
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [CarePlan](https://www.hl7.org/fhir/careplan.html) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<details>
+ <summary><code>POST</code></summary>
+
+##### Parameters
+
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [CarePlan](https://www.hl7.org/fhir/careplan.html) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Read</b></code></summary>
 Returnerer data knyttet til en tjeneste med id som er i samsvar med verdi fra forespørsel.
+<br/><br/>
+<details>
+ <summary><code>GET</code> </summary>
 
-### Tjeneste.Opprett - POST
+##### Parameters
 
+> | name    |  type     | data type    | description |
+> |---------|-----------|--------------|-------------|
+> | plan_id | required  | uuid         |             |
+
+##### Responses
+
+> | http code | content-type                  | response                                                                                                                                        |
+> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [CarePlan](https://www.hl7.org/fhir/careplan.html) `}`  |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Create</b></code></summary>
 Opprett en tjeneste med verdier fra forespørsel. Tjeneste kan potensiellt knyttes til en pasient.
+ <br/><br/>
+<details>
+ <summary><code>POST</code></summary>
 
-### Tjeneste.Oppdater - PUT/PATCH
+##### Parameters
 
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                  |
+> |-----------|-----------------------------------|-------------------------------------------|
+> | `201`     | `text/plain;charset=UTF-8`        | ``                                        |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Update</b></code></summary>
 Oppdater en tjeneste med verdier fra forespørsel, instans av tjeneste identifiseres med id.
+<br/><br/>
+<details>
+ <summary><code>PUT</code></summary>
+
+##### Parameters
+
+> | name    | type       | data type | description |
+> |---------|------------|-----------|-------------|
+> | plan_id | required   | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                                                                                                               |
+> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        | `{` [CarePlan](https://www.hl7.org/fhir/careplan.html) `}`   |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+
+
+</details>
+<details>
+ <summary><code>PATCH</code></summary>
+
+##### Parameters
+
+> | name       |  type     | data type   | description |
+> |------------|-----------|-------------|-------------|
+> | plan_id    | required  | uuid        |             |
+
+##### Responses
+
+> | http code | content-type       | response                                  |
+> |-----------|--------------------|-------------------------------------------|
+> | `204`     | ``                 | `NO CONTENT`                              |
+> | `400`     | `application/json` | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json` | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+</details>
