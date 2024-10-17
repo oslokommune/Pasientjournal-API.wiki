@@ -6,15 +6,15 @@ et journalsystem.
 
 <details>
  <summary> <code><b>Search</b></code></summary>
- Hent liste med pasienter i samsvar med søkekriterier, returnerer 0 til mange pasienter for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om pasient inklusive id.<br/><br/>
+ Hent liste med pasienter i samsvar med søkekriterier, returnerer 0 til mange pasienter for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om pasient inklusive id.<br/>
 <details>
  <summary><code>GET</code></summary>
 
 ##### Parameters
 
-> | name         | type       | data type   | description |
-> |--------------|------------|-------------|-------------|
-> | patient_id   | required   | uuid        |             |
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
 ##### Responses
 
@@ -31,9 +31,9 @@ et journalsystem.
 
 ##### Parameters
 
-> | name        |  type     | data type   | description |
-> |-------------|-----------|-------------|-------------|
-> | patient_id  | required  | uuid        |             |
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
 ##### Responses
 
@@ -49,7 +49,7 @@ et journalsystem.
 </details>
 <details>
 <summary> <code><b>Read</b></code></summary>
-Returnerer personalia og annen data knyttet til pasient med id i samsvar med verdi fra forespørsel. <br/><br/>
+Returnerer personalia og annen data knyttet til pasient med id i samsvar med verdi fra forespørsel. <br/>
 <details>
  <summary><code>GET</code> </summary>
 
@@ -73,15 +73,15 @@ Returnerer personalia og annen data knyttet til pasient med id i samsvar med ver
 </details>
 <details>
 <summary> <code><b>Create</b></code></summary>
-Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som er unik for journalsystemet. Hvis en pasient allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen ny pasient.  <br/><br/>
+Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som er unik for journalsystemet. Hvis en pasient allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen ny pasient.  <br/>
 <details>
  <summary><code>POST</code></summary>
 
 ##### Parameters
 
-> | name          |  type     | data type | description |
-> |---------------|-----------|-----------|-------------|
-> | patient_id    | required  | uuid      |             |
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
 ##### Responses
 
@@ -97,7 +97,7 @@ Opprett ny pasient med verdier fra forespørsel. Ny pasient opprettes med id som
 </details>
 <details>
 <summary> <code><b>Update</b></code></summary>
-Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  <br/><br/>
+Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  <br/>
 <details>
  <summary><code>PUT</code></summary>
 
@@ -148,15 +148,15 @@ bruker og personell å betrakte som likestilte.
 
 <details>
  <summary> <code><b>Search</b></code></summary>
-Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange brukere for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om bruker inklusive id.  <br/><br/>
+Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange brukere for kombinasjon av søkeparametere. Liste inneholder basisinformasjon om bruker inklusive id.  <br/>
 <details>
  <summary><code>GET</code></summary>
 
 ##### Parameters
 
-> | name    | type     | data type | description |
-> |---------|----------|-----------|-------------|
-> | user_id | required | uuid      |             |
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
 ##### Responses
 
@@ -173,9 +173,9 @@ Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange br
 
 ##### Parameters
 
-> | name      | type       | data type | description |
-> |-----------|------------|-----------|-------------|
-> | user_id   | required   | uuid      |             |
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
 ##### Responses
 
@@ -191,7 +191,7 @@ Hent liste med personell i samsvar med søkekriterier, returnerer 0 til mange br
 </details>
 <details>
 <summary> <code><b>Read</b></code></summary>
-Returnerer personalia og annen data knyttet til bruker med id i samsvar med verdi fra forespørsel.  <br/><br/>
+Returnerer personalia og annen data knyttet til bruker med id i samsvar med verdi fra forespørsel.  <br/>
 <details>
  <summary><code>GET</code> </summary>
 
@@ -238,15 +238,15 @@ Felles Tillitsmodell.
 </details>
 <details>
 <summary> <code><b>Create</b></code></summary>
-Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik id i journalsystemet. Hvis en bruker allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen bruker.  <br/><br/>
+Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik id i journalsystemet. Hvis en bruker allerede finnes (match på f-fn, d-nr eller fødselsdato og fornavn/etternavn) opprettes ingen bruker.  <br/>
 <details>
  <summary><code>POST</code></summary>
 
 ##### Parameters
 
-> | name      |  type     | data type   | description |
-> |-----------|-----------|-------------|-------------|
-> |    |   |          |             |
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
 ##### Responses
 
@@ -262,7 +262,7 @@ Opprett en bruker med verdier fra forespørsel. Ny bruker får opprettet en unik
 </details>
 <details>
 <summary> <code><b>Update</b></code></summary>
-Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <br/><br/>
+Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <br/>
 <details>
  <summary><code>PUT</code></summary>
 
@@ -312,57 +312,300 @@ Pasient og personell har en tilknytning til en lokasjon og en hendelse har typis
 “konsultasjon”. En hendelse er avgrenset i tid. I denne beskrivelsen er begrepene hendelse og kontakt å betrakte som
 likestilte.
 
-### Hendelse.Søk - GET/POST
-
+<details>
+ <summary> <code><b>Search</b></code></summary>
 Hent liste med hendelser som er i samsvar med søkekriterier, returnerer 0 til mange hendelser for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon om hendelse slik som tidspunkt, type, lokasjon, pasient og
 id.
+<br/>
+<details>
+ <summary><code>GET</code></summary>
 
-### Hendelse.Hent - GET
+##### Parameters
 
-Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra forespørsel.
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
 
-### Hendelse.Opprett - POST
+##### Responses
 
+> | http code | content-type                | response                                                                                                                                          |
+> |-----------|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Encounter](https://hl7norway.github.io/AuditEvent/currentbuild/StructureDefinition-no-domain-Trustframework-Encounter.html) `]}`  |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                                                          |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                                                         |
+
+
+</details>
+<details>
+ <summary><code>POST</code></summary>
+
+##### Parameters
+
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                                                          |
+> |-----------|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Encounter](https://hl7norway.github.io/AuditEvent/currentbuild/StructureDefinition-no-domain-Trustframework-Encounter.html) `]}`  |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                                                          |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                                                         |
+
+
+</details>
+<hr style="border-top: 1px dotted gray;">
+</details>
+<details>
+<summary> <code><b>Read</b></code></summary>
+Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra forespørsel. <br/>
+<details>
+ <summary><code>GET</code> </summary>
+
+##### Parameters
+
+> | name         |  type     | data type    | description |
+> |--------------|-----------|--------------|-------------|
+> | encounter_id | required  | uuid         |             |
+
+##### Responses
+
+> | http code | content-type                  | response                                                                                                                                        |
+> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [Encounter](https://hl7norway.github.io/AuditEvent/currentbuild/StructureDefinition-no-domain-Trustframework-Encounter.html) `}`  |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+
+
+</details>
+<hr style="border-top: 1px dotted gray;">
+</details>
+<details>
+<summary> <code><b>Create</b></code></summary>
 Opprett en hendelse med verdier fra forespørsel.
+ <br/>
+<details>
+ <summary><code>POST</code></summary>
 
-### Hendelse.Oppdater - PUT/PATCH
+##### Parameters
 
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                  |
+> |-----------|-----------------------------------|-------------------------------------------|
+> | `201`     | `text/plain;charset=UTF-8`        | ``                                        |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+<hr style="border-top: 1px dotted gray;">
+</details>
+<details>
+<summary> <code><b>Update</b></code></summary>
 Oppdater en hendelse med verdier fra forespørsel, hendelsen identifiseres med id.
+<br/>
+<details>
+ <summary><code>PUT</code></summary>
+
+##### Parameters
+
+> | name         | type       | data type | description |
+> |--------------|------------|-----------|-------------|
+> | encounter_id | required   | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                                                                                                               |
+> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        | `{` [Encounter](https://hl7norway.github.io/AuditEvent/currentbuild/StructureDefinition-no-domain-Trustframework-Encounter.html) `}`   |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+
+
+</details>
+<details>
+ <summary><code>PATCH</code></summary>
+
+##### Parameters
+
+> | name          |  type     | data type   | description |
+> |---------------|-----------|-------------|-------------|
+> | encounter_id  | required  | uuid        |             |
+
+##### Responses
+
+> | http code | content-type       | response                                  |
+> |-----------|--------------------|-------------------------------------------|
+> | `204`     | ``                 | `NO CONTENT`                              |
+> | `400`     | `application/json` | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json` | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+</details>
+
+<hr style="border-top: 2px solid">
 
 ## Avtale
-
 Kategori av operasjoner relatert til en pasientavtale. En avtale har typisk en tilknytning både til en pasient og en
 lokasjon. En avtale er avgrenset i tid og har typisk en status for om den er aktiv, fremtidig eller avsluttet.
 
-### Avtale.Søk - GET/POST
-
+<details>
+ <summary> <code><b>Search</b></code></summary>
 Hent liste med avtaler som er i samsvar med søkekriterier, returnerer 0 til mange avtaler for kombinasjon av
 søkeparametere. Liste inneholder grunnleggende informasjon om avtale slik som tidspunkt, lokasjon, status og id.
 
-Mulige søkekriterier:
+<br/>
+<details>
+ <summary><code>GET</code></summary>
 
-* avdeling/team/enhet
+##### Parameters
 
-* pasient
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+> | department_id | optional | uuid      |             |
+> | user_id       | optional | uuid      |             |
+> | type          | optional | string    |             |
+> | status        | optional | string    |             |
 
-* ansatt
+##### Responses
 
-* type avtale
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
 
-* ikke startet/aktiv/avsluttet
 
-### Avtale.Hent - GET
+</details>
+<details>
+ <summary><code>POST</code></summary>
 
+##### Parameters
+
+> | name          | type     | data type | description |
+> |---------------|----------|-----------|-------------|
+> | patient_id    | optional | uuid      |             | 
+> | department_id | optional | uuid      |             |
+> | user_id       | optional | uuid      |             |
+> | type          | optional | string    |             |
+> | status        | optional | string    |             |
+
+##### Responses
+
+> | http code | content-type                | response                                                                                                     |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `]}`   |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+
+
+</details>
+<hr style="border-top: 1px dotted gray;">
+</details>
+<details>
+<summary> <code><b>Read</b></code></summary>
 Returnerer data knyttet til en avtale med id som er i samsvar med verdi fra forespørsel.
+<br/>
+<details>
+ <summary><code>GET</code> </summary>
 
-### Avtale.Opprett - POST
+##### Parameters
 
+> | name             |  type     | data type    | description |
+> |------------------|-----------|--------------|-------------|
+> | appointment_id   | required  | uuid         |             |
+
+##### Responses
+
+> | http code | content-type                  | response                                                                                                                                        |
+> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `}`  |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+
+
+</details>
+<hr style="border-top: 1px dotted gray;">
+</details>
+<details>
+<summary> <code><b>Create</b></code></summary>
 Opprett en avtale med verdier fra forespørsel.
+ <br/>
+<details>
+ <summary><code>POST</code></summary>
 
-### Avtale.Oppdater - PUT/PATCH
+##### Parameters
 
+> | name | type | data type | description |
+> |------|------|-----------|-------------|
+> |      |      |           |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                  |
+> |-----------|-----------------------------------|-------------------------------------------|
+> | `201`     | `text/plain;charset=UTF-8`        | ``                                        |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+<hr style="border-top: 1px dotted gray;">
+</details>
+<details>
+<summary> <code><b>Update</b></code></summary>
 Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id.
+<br/>
+<details>
+ <summary><code>PUT</code></summary>
+
+##### Parameters
+
+> | name           | type       | data type | description |
+> |----------------|------------|-----------|-------------|
+> | appointment_id | required   | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                                                                                                               |
+> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        | `{` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `}`   |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+
+
+</details>
+<details>
+ <summary><code>PATCH</code></summary>
+
+##### Parameters
+
+> | name          |  type     | data type   | description |
+> |---------------|-----------|-------------|-------------|
+> | appointment_id    | required  | uuid        |             |
+
+##### Responses
+
+> | http code | content-type       | response                                  |
+> |-----------|--------------------|-------------------------------------------|
+> | `204`     | ``                 | `NO CONTENT`                              |
+> | `400`     | `application/json` | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json` | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+</details>
+
+<hr style="border-top: 2px solid">
 
 ## Notat
 

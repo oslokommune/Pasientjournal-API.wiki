@@ -3,6 +3,7 @@
 [Operasjoner](Operasjoner)
 - [Pasient](Operasjoner#pasient)   
 - [Personell](Operasjoner#personell)   
-
+- [Hendelse](Operasjoner#hendelse)
+- [Avtale](Operasjoner#avtale)
 
 
