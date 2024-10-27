@@ -55,9 +55,9 @@ Returnerer personalia og annen data knyttet til pasient med id i samsvar med ver
 
 ##### Parameters
 
-> | name          |  type     | data type    | description |
-> |---------------|-----------|--------------|-------------|
-> | patient_id    | required  | uuid         |             |
+> | name  |  type     | data type    | description |
+> |-------|-----------|--------------|-------------|
+> | id    | required  | uuid         |             |
 
 ##### Responses
 
@@ -103,9 +103,9 @@ Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  
 
 ##### Parameters
 
-> | name         | type       | data type | description |
-> |--------------|------------|-----------|-------------|
-> | patient_id   | required   | uuid      |             |
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
 
 ##### Responses
 
@@ -122,9 +122,9 @@ Oppdater pasient med verdier fra forespørsel, pasienten identifiseres med id.  
 
 ##### Parameters
 
-> | name          |  type     | data type   | description |
-> |---------------|-----------|-------------|-------------|
-> | patient_id    | required  | uuid        |             |
+> | name  |  type     | data type   | description |
+> |-------|-----------|-------------|-------------|
+> | id    | required  | uuid        |             |
 
 ##### Responses
 
@@ -197,9 +197,9 @@ Returnerer personalia og annen data knyttet til bruker med id i samsvar med verd
 
 ##### Parameters
 
-> | name    | type     | data type | description |
-> |---------|----------|-----------|-------------|
-> | user_id | required | uuid      |             |
+> | name | type     | data type | description |
+> |------|----------|-----------|-------------|
+> | id   | required | uuid      |             |
 
 ##### Responses
 
@@ -221,7 +221,7 @@ Felles Tillitsmodell.
 
 > | name    | type       | data type | description                   |
 > |---------|------------|-----------|-------------------------------|
-> | user_id | required   | uuid      |                               |
+> | id      | required   | uuid      |                               |
 > | context | required   | string    | hvis verdi returner kontekst  |
 
 ##### Responses
@@ -268,9 +268,9 @@ Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <b
 
 ##### Parameters
 
-> | name      | type     | data type | description |
-> |-----------|----------|-----------|-------------|
-> | user_id   | required | uuid      |             |
+> | name | type     | data type | description |
+> |------|----------|-----------|-------------|
+> | id   | required | uuid      |             |
 
 ##### Responses
 
@@ -287,9 +287,9 @@ Oppdater bruker med verdier fra forespørsel, brukeren identifiseres med id.  <b
 
 ##### Parameters
 
-> | name    | type       | data type | description |
-> |---------|------------|-----------|-------------|
-> | user_id | required   | uuid      |             |
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
 
 ##### Responses
 
@@ -366,9 +366,9 @@ Returnerer data knyttet til en hendelse med id som er i samsvar med verdi fra fo
 
 ##### Parameters
 
-> | name         |  type     | data type    | description |
-> |--------------|-----------|--------------|-------------|
-> | encounter_id | required  | uuid         |             |
+> | name |  type     | data type    | description |
+> |------|-----------|--------------|-------------|
+> | id   | required  | uuid         |             |
 
 ##### Responses
 
@@ -416,9 +416,9 @@ Oppdater en hendelse med verdier fra forespørsel, hendelsen identifiseres med i
 
 ##### Parameters
 
-> | name         | type       | data type | description |
-> |--------------|------------|-----------|-------------|
-> | encounter_id | required   | uuid      |             |
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
 
 ##### Responses
 
@@ -435,9 +435,9 @@ Oppdater en hendelse med verdier fra forespørsel, hendelsen identifiseres med i
 
 ##### Parameters
 
-> | name          |  type     | data type   | description |
-> |---------------|-----------|-------------|-------------|
-> | encounter_id  | required  | uuid        |             |
+> | name  |  type     | data type   | description |
+> |-------|-----------|-------------|-------------|
+> | id    | required  | uuid        |             |
 
 ##### Responses
 
@@ -520,17 +520,17 @@ Returnerer data knyttet til en avtale med id som er i samsvar med verdi fra fore
 
 ##### Parameters
 
-> | name             |  type     | data type    | description |
-> |------------------|-----------|--------------|-------------|
-> | appointment_id   | required  | uuid         |             |
+> | name   |  type     | data type    | description |
+> |--------|-----------|--------------|-------------|
+> | id     | required  | uuid         |             |
 
 ##### Responses
 
-> | http code | content-type                  | response                                                                                                                                        |
-> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-> | `200`     | `application/json`            | `{"result": ` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `}`  |
-> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
-> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+> | http code | content-type                  | response                                                                                                 |
+> |-----------|-------------------------------|----------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `}` |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                 |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                |
 
 
 </details>
@@ -570,17 +570,17 @@ Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id.
 
 ##### Parameters
 
-> | name           | type       | data type | description |
-> |----------------|------------|-----------|-------------|
-> | appointment_id | required   | uuid      |             |
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
 
 ##### Responses
 
-> | http code | content-type                      | response                                                                                                                               |
-> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-> | `200`     | `text/plain;charset=UTF-8`        | `{` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `}`   |
-> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
-> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+> | http code | content-type                      | response                                                                                        |
+> |-----------|-----------------------------------|-------------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        |  `{` [Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2) `}` |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                        |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                       |
 
 
 </details>
@@ -589,9 +589,9 @@ Oppdater en avtale med verdier fra forespørsel, avtalen identifiseres med id.
 
 ##### Parameters
 
-> | name          |  type     | data type   | description |
-> |---------------|-----------|-------------|-------------|
-> | appointment_id    | required  | uuid        |             |
+> | name |  type     | data type   | description |
+> |------|-----------|-------------|-------------|
+> | id   | required  | uuid        |             |
 
 ##### Responses
 
@@ -630,11 +630,11 @@ søkeparametere. Liste inneholder grunnleggende informasjon slik som tittel, typ
 
 ##### Responses
 
-> | http code | content-type                | response                                                                                                     |
-> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
-> | `200`     | `application/json`          | `{"result": [` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `]}`   |
-> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
-> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+> | http code | content-type                | response                                                                                       |
+> |-----------|-----------------------------|------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          | `{"result": [` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `]}` |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                       |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                      |
 
 
 </details>
@@ -670,17 +670,17 @@ Returnerer data knyttet til et notat med id som er i samsvar med verdi fra fores
 
 ##### Parameters
 
-> | name  |  type     | data type    | description |
-> |-------|-----------|--------------|-------------|
-> | note_id | required  | uuid         |             |
+> | name |  type     | data type    | description |
+> |------|-----------|--------------|-------------|
+> | id   | required  | uuid         |             |
 
 ##### Responses
 
-> | http code | content-type                  | response                                                                                                                                        |
-> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-> | `200`     | `application/json`            | `{"result": ` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `}`  |
-> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
-> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+> | http code | content-type                  | response                                                                                     |
+> |-----------|-------------------------------|----------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `}` |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                     |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                    |
 
 
 </details>
@@ -720,17 +720,17 @@ Oppdater et notat med verdier fra forespørsel, notatet identifiseres med id.
 
 ##### Parameters
 
-> | name    | type       | data type | description |
-> |---------|------------|-----------|-------------|
-> | note_id | required   | uuid      |             |
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
 
 ##### Responses
 
-> | http code | content-type                      | response                                                                                                                               |
-> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-> | `200`     | `text/plain;charset=UTF-8`        | `{` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `}`   |
-> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
-> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+> | http code | content-type                     | response                                                                             |
+> |-----------|----------------------------------|--------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`       | `{` [Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition) `}`   |
+> | `400`     | `application/json`               | `{"code":"400","message":"Bad Request"}`                                             |
+> | `401`     | `application/json`               | `{"code":"401","message":"Unauthorized"}`                                            |
 
 
 </details>
@@ -739,9 +739,9 @@ Oppdater et notat med verdier fra forespørsel, notatet identifiseres med id.
 
 ##### Parameters
 
-> | name         |  type     | data type   | description |
-> |--------------|-----------|-------------|-------------|
-> | note_id  | required  | uuid        |             |
+> | name  |  type     | data type   | description |
+> |-------|-----------|-------------|-------------|
+> | id    | required  | uuid        |             |
 
 ##### Responses
 
@@ -823,9 +823,9 @@ Returnerer data knyttet til et dokument med id som er i samsvar med verdi fra fo
 
 ##### Parameters
 
-> | name        |  type     | data type    | description |
-> |-------------|-----------|--------------|-------------|
-> | document_id | required  | uuid         |             |
+> | name |  type     | data type    | description |
+> |------|-----------|--------------|-------------|
+> | id   | required  | uuid         |             |
 
 ##### Responses
 
@@ -873,17 +873,17 @@ Oppdater et dokument med verdier fra forespørsel, dokumentet identifiseres med 
 
 ##### Parameters
 
-> | name         | type       | data type | description |
-> |--------------|------------|-----------|-------------|
-> | document_id  | required   | uuid      |             |
+> | name  | type       | data type | description |
+> |-------|------------|-----------|-------------|
+> | id    | required   | uuid      |             |
 
 ##### Responses
 
-> | http code | content-type                      | response                                                                                                                               |
-> |-----------|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+> | http code | content-type                      | response                                                                                         |
+> |-----------|-----------------------------------|--------------------------------------------------------------------------------------------------|
 > | `200`     | `text/plain;charset=UTF-8`        | `{` [DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference) `}`   |
-> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                                                               |
-> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                                                              |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                         |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                        |
 
 
 </details>
@@ -892,9 +892,9 @@ Oppdater et dokument med verdier fra forespørsel, dokumentet identifiseres med 
 
 ##### Parameters
 
-> | name         |  type     | data type   | description |
-> |--------------|-----------|-------------|-------------|
-> | document_id  | required  | uuid        |             |
+> | name  |  type     | data type   | description |
+> |-------|-----------|-------------|-------------|
+> | id    | required  | uuid        |             |
 
 ##### Responses
 
@@ -931,11 +931,11 @@ id.
 
 ##### Responses
 
-> | http code | content-type                | response                                                                                                     |
-> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
-> | `200`     | `application/json`          | `{"result": [` [CarePlan](https://www.hl7.org/fhir/careplan.html) `]}`   |
-> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                                     |
-> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                                    |
+> | http code | content-type               | response                                                                   |
+> |-----------|----------------------------|----------------------------------------------------------------------------|
+> | `200`     | `application/json`         | `{"result": [` [CarePlan](https://www.hl7.org/fhir/careplan.html) `]}`     |
+> | `400`     | `application/json`         | `{"code":"400","message":"Bad Request"}`                                   |
+> | `401`     | `application/json`         | `{"code":"401","message":"Unauthorized"}`                                  |
 
 
 </details>
@@ -944,9 +944,9 @@ id.
 
 ##### Parameters
 
-> | name          | type     | data type | description |
-> |---------------|----------|-----------|-------------|
-> | patient_id    | optional | uuid      |             | 
+> | name    | type     | data type | description |
+> |---------|----------|-----------|-------------|
+> | id      | optional | uuid      |             | 
 
 ##### Responses
 
@@ -969,9 +969,9 @@ Returnerer data knyttet til en tjeneste med id som er i samsvar med verdi fra fo
 
 ##### Parameters
 
-> | name    |  type     | data type    | description |
-> |---------|-----------|--------------|-------------|
-> | plan_id | required  | uuid         |             |
+> | name |  type     | data type    | description |
+> |------|-----------|--------------|-------------|
+> | id   | required  | uuid         |             |
 
 ##### Responses
 
@@ -1019,9 +1019,9 @@ Oppdater en tjeneste med verdier fra forespørsel, instans av tjeneste identifis
 
 ##### Parameters
 
-> | name    | type       | data type | description |
-> |---------|------------|-----------|-------------|
-> | plan_id | required   | uuid      |             |
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
 
 ##### Responses
 
@@ -1038,9 +1038,158 @@ Oppdater en tjeneste med verdier fra forespørsel, instans av tjeneste identifis
 
 ##### Parameters
 
-> | name       |  type     | data type   | description |
-> |------------|-----------|-------------|-------------|
-> | plan_id    | required  | uuid        |             |
+> | name |  type     | data type   | description |
+> |------|-----------|-------------|-------------|
+> | id   | required  | uuid        |             |
+
+##### Responses
+
+> | http code | content-type       | response                                  |
+> |-----------|--------------------|-------------------------------------------|
+> | `204`     | ``                 | `NO CONTENT`                              |
+> | `400`     | `application/json` | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json` | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+</details>
+
+## Målinger
+
+Kategori av operasjoner relatert til målinger og observasjoner. En måling har typisk en tydelig definert type med tilhørende verdisett og kodeverk. Målinger har en tilknytning til en
+pasient og opptrer gjerne i relasjon til andre målinger, hendelser eller prosedyrer. Det utveksles i dag en rekke målinger via Velferdsteknologisk Knutepunkt som har en egen 
+[FHIR profilering](https://simplifier.net/guide/VelferdsteknologiskknutepunktDHOR4/Observation?version=current). Nye nasjonale tjenester for tilgang til [målinger](https://utviklerportal.nhn.no/informasjonstjenester/pasientens-maaledata/) 
+og [laboratoriesvar](https://www.nhn.no/tjenester/pasientens-provesvar) benytter seg av flere av de samme ressursene. I denne beskrivelsen er begrepene observasjon og måling å betrakte som likestilte.
+
+<details>
+ <summary> <code><b>Search</b></code></summary>
+Hent liste med observasjoner i samsvar med angitte søkekriterier, returnerer 0 til mange observasjoner for kombinasjon av
+søkeparametere. Liste inneholder grunnleggende informasjon slik som type/kategori, pasient, dato opprettet, verdi og
+id for en observasjon.
+<br/><br/>
+<details>
+ <summary><code>GET</code></summary>
+
+##### Parameters
+
+> | name       | type     | data type | description |
+> |------------|----------|-----------|-------------|
+> | patient_id | optional | uuid      |             | 
+> | type       | optional | string    |             | 
+
+##### Responses
+
+> | http code | content-type                | response                                                                                               |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          |  `{"result": [` [Observation](https://simplifier.net/packages/hl7.fhir.r4.core/4.0.1/files/83132) `]}` |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                               |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                              |
+
+
+</details>
+<details>
+ <summary><code>POST</code></summary>
+
+##### Parameters
+
+> | name         | type     | data type | description |
+> |--------------|----------|-----------|-------------|
+> | patient_id   | optional | uuid      |             | 
+> | type         | optional | string    |             | 
+> 
+##### Responses
+
+> | http code | content-type                | response                                                                                               |
+> |-----------|-----------------------------|--------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`          |  `{"result": [` [Observation](https://simplifier.net/packages/hl7.fhir.r4.core/4.0.1/files/83132) `]}` |
+> | `400`     | `application/json`          | `{"code":"400","message":"Bad Request"}`                                                               |
+> | `401`     | `application/json`          | `{"code":"401","message":"Unauthorized"}`                                                              |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Read</b></code></summary>
+Returnerer data knyttet til en observasjon med id som er i samsvar med verdi fra forespørsel.
+<br/><br/>
+<details>
+ <summary><code>GET</code> </summary>
+
+##### Parameters
+
+> | name |  type     | data type    | description |
+> |------|-----------|--------------|-------------|
+> | id   | required  | uuid         |             |
+
+##### Responses
+
+> | http code | content-type                  | response                                                                                                                                        |
+> |-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
+> | `200`     | `application/json`            | `{"result": ` [Observation](https://simplifier.net/packages/hl7.fhir.r4.core/4.0.1/files/83132) `}`  |
+> | `400`     | `application/json`            | `{"code":"400","message":"Bad Request"}`                                                                                                        |
+> | `401`     | `application/json`            | `{"code":"401","message":"Unauthorized"}`                                                                                                       |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Create</b></code></summary>
+Opprett en observasjon med verdier fra forespørsel. 
+ <br/><br/>
+<details>
+ <summary><code>POST</code></summary>
+
+##### Parameters
+
+> | name | type     | data type | description      |
+> |------|----------|-----------|------------------|
+> | type | required | string    | Type observasjon |
+
+##### Responses
+
+> | http code | content-type                      | response                                  |
+> |-----------|-----------------------------------|-------------------------------------------|
+> | `201`     | `text/plain;charset=UTF-8`        | ``                                        |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}` |
+
+
+</details>
+<hr style="border: 2px solid gray;">
+</details>
+<details>
+<summary> <code><b>Update</b></code></summary>
+Oppdater en observasjon med verdier fra forespørsel.
+<br/><br/>
+<details>
+ <summary><code>PUT</code></summary>
+
+##### Parameters
+
+> | name | type       | data type | description |
+> |------|------------|-----------|-------------|
+> | id   | required   | uuid      |             |
+
+##### Responses
+
+> | http code | content-type                      | response                                                                                  |
+> |-----------|-----------------------------------|-------------------------------------------------------------------------------------------|
+> | `200`     | `text/plain;charset=UTF-8`        | `{` [Observation](https://simplifier.net/packages/hl7.fhir.r4.core/4.0.1/files/83132) `}` |
+> | `400`     | `application/json`                | `{"code":"400","message":"Bad Request"}`                                                  |
+> | `401`     | `application/json`                | `{"code":"401","message":"Unauthorized"}`                                                 |
+
+
+</details>
+<details>
+ <summary><code>PATCH</code></summary>
+
+##### Parameters
+
+> | name |  type     | data type   | description |
+> |------|-----------|-------------|-------------|
+> | id   | required  | uuid        |             |
 
 ##### Responses
 
