@@ -8,5 +8,5 @@
 - [Notat](Operasjoner#notat)
 - [Dokument](Operasjoner#dokument)
 - [Tjeneste](Operasjoner#tjeneste)
-
+- [Målinger](Operasjoner#målinger)
 
