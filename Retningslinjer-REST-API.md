@@ -10,15 +10,12 @@ EPJ skal tilby API som til enhver tid baserer seg på anbefalt versjon og norske
 
 Sentrale ressurser som foreslås støttet er: 
 
-
+[Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2)  
+[CarePlan](https://www.hl7.org/fhir/careplan.html)  
+[Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition)  
+[DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference)  
+[Encounter](https://hl7norway.github.io/AuditEvent/currentbuild/StructureDefinition-no-domain-Trustframework-Encounter.html)  
+[Location](https://simplifier.net/hl7norwayno-basis/nobasislocation)  
+[Observation]()  
 [Patient](https://simplifier.net/hl7norwayno-basis/nobasispatient)  
 [Practitioner](https://simplifier.net/hl7norwayno-basis/nobasispractitioner)   
-[Appointment](https://simplifier.net/hl7norwayno-basis/nobasisappointment-duplicate-2)  
-`[Encounter](https://hl7norway.github.io/AuditEvent/currentbuild/StructureDefinition-no-domain-Trustframework-Encounter.html)`   
-[Composition](https://simplifier.net/hl7norwayno-basis/nobasiscomposition)  
-[Location](https://simplifier.net/hl7norwayno-basis/nobasislocation)  
-[DocumentReference](https://simplifier.net/hl7norwayno-basis/nobasisdocumentreference)  
-[CarePlan](https://www.hl7.org/fhir/careplan.html)  
-
-
-Under følger en overordnet beskrivelse av HTTP REST operasjoner som forventes å være tilgjengelige.

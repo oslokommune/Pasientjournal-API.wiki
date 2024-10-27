@@ -1,3 +1,5 @@
+Under følger en overordnet beskrivelse av HTTP REST operasjoner som forventes å være tilgjengelige.
+
 ## Pasient 
 
 Kategori av operasjoner relatert til pasienter. En pasient er et individ med en unik system-id og typisk en nasjonal
